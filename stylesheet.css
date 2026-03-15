@@ -1,0 +1,75 @@
+.drafts-popup-content {
+    min-width: 520px;
+    padding: 12px;
+}
+
+.drafts-popup-content.dark-mode {
+    color: white;
+}
+
+.drafts-popup-content.light-mode {
+    color: black;
+}
+
+.drafts-header {
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.drafts-title {
+    font-weight: 900;
+    font-size: 16px;
+    text-align: center;
+}
+
+.drafts-scrollview {
+    min-height: 390px;
+    max-height: 780px;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.drafts-scrollview.dark-mode {
+    background-color: rgba(60, 60, 60, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.drafts-scrollview.light-mode {
+    background-color: rgba(240, 240, 240, 0.95);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.drafts-text-container {
+    padding: 10px;
+}
+
+.drafts-text-container.dark-mode {
+    background-color: rgba(30, 30, 30, 0.8);
+    color: white;
+}
+
+.drafts-text-container.light-mode {
+    background-color: rgba(255, 255, 255, 0.8);
+    color: black;
+}
+
+.drafts-toolbar {
+    padding-top: 12px;
+}
+
+.drafts-toolbar-btn {
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: bold;
+    transition-duration: 100ms;
+}
+
+.drafts-toolbar-btn:hover {
+    background-color: rgba(61, 237, 73, 0.15);
+}
+
+.drafts-toolbar-btn:active {
+    background-color: #59b67d;
+    color: white;
+}
